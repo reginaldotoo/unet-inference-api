@@ -1,3 +1,5 @@
+# Pin these to the versions in the environment where the model was trained
+# (run `pip freeze` there): Keras model files depend on the TensorFlow version.
 fastapi
 uvicorn
 tensorflow

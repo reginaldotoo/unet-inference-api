@@ -1,0 +1,8 @@
+# Everything needed to run the tests (TensorFlow is not needed: the tests use a stand-in model)
+fastapi
+uvicorn
+httpx
+numpy
+rasterio
+scipy
+pytest
