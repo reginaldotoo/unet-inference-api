@@ -1,0 +1,7 @@
+.git
+tests
+__pycache__
+*.pyc
+*.tif
+*.keras
+.DS_Store
