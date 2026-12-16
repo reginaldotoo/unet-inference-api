@@ -9,7 +9,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends libexpat1 \
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY api.py unet_inference.py ./
+COPY api.py UNet_Inference.py ./
 
 # Mount your data folder here (model, normalisation file and one folder per site)
 ENV DATA_DIR=/data

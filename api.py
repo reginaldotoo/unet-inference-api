@@ -3,7 +3,7 @@ import os
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 
-import unet_inference as inf
+import UNet_Inference as inf
 
 app = FastAPI(title='U-Net Geospatial Inference API')
 

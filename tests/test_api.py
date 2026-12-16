@@ -7,7 +7,7 @@ from fastapi.testclient import TestClient
 from scipy.ndimage import label as scipy_label
 from scipy.stats import mode
 
-import unet_inference as inf
+import UNet_Inference as inf
 from api import app
 
 
