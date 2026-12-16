@@ -118,7 +118,7 @@ They cover site discovery, prediction and download through the API, images small
 | File | Description |
 |------|-------------|
 | `api.py` | FastAPI endpoints |
-| `unet_inference.py` | Site discovery, tiled inference, blending and post-processing |
+| `UNet_Inference.py` | Site discovery, tiled inference, blending and post-processing |
 | `tests/test_api.py` | API and post-processing tests |
 | `Dockerfile` | Container image |
 | `requirements.txt` / `requirements-dev.txt` | Runtime and test dependencies |
